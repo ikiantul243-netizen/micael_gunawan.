@@ -2,8 +2,8 @@
 
 **Identitas Praktikan**
 
-* **Nama:** Clementin Christianingsi Mune Harum
-* **NIM:** 2501010363
+* **Nama:** Mikael Gunawan Antul
+* **NIM:** 2501010318
 
 **Informasi Mata Kuliah**
 
